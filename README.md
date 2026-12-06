@@ -1,11 +1,9 @@
 # CardioPOC
 
-The next step after BloodWorkPOC: the same idea (human readable Lean rules, and
-a list of which rule "fired" for each patient), now on a real public dataset of
-1,000 patients with a known answer for each one (heart disease present or absent).
+The real public dataset of 1,000 patients with a known answer for each one (heart disease present or absent).
 Because every patient has a real answer, we can measure how often each rule agrees.
 
-> **Status:** all 5 planned steps are done: the rules with input checks (step 1),
+> **Status:** The rules with input checks (step 1),
 > the theorems (step 2), the run on all 1,000 patients (step 3), the evaluation
 > notebook (step 4), and `RULES.md` for clinician review (step 5). The blood
 > pressure rule follows the ACC/AHA 2017 stages. **Next: a clinician reviews `RULES.md`.**
