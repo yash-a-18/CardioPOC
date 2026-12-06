@@ -1,0 +1,13 @@
+# Tells Lake (Lean's build tool) what to build.
+name = "CardioPOC"
+version = "0.1.0"
+defaultTargets = ["CardioPOC", "cardiopoc"]
+
+# The library: our rules and theorems.
+[[lean_lib]]
+name = "CardioPOC"
+
+# The command line program that Python calls once per patient.
+[[lean_exe]]
+name = "cardiopoc"
+root = "Main"

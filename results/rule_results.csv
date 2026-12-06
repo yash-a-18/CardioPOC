@@ -1,0 +1,1001 @@
+patientid,restingBP,serumcholestrol,fastingbloodsugar,restingrelectro,result,needs_review,target
+103368,171,0,0,1,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+119250,94,229,0,1,Abnormal resting ECG,0,0
+119372,133,142,0,0,Stage 1 hypertension,0,0
+132514,138,295,1,1,Stage 1 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+146211,199,0,0,2,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+148462,173,0,0,0,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+168686,130,240,0,2,Stage 1 hypertension; High cholesterol; Abnormal resting ECG,0,1
+170498,127,345,0,0,High cholesterol,0,0
+188225,121,357,0,1,High cholesterol; Abnormal resting ECG,0,0
+192523,190,181,0,1,Stage 2 hypertension; Abnormal resting ECG,0,1
+201030,190,529,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+208877,192,409,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+223295,129,135,0,1,Abnormal resting ECG,0,0
+226481,98,209,0,0,No risk rule fired,0,0
+229445,170,354,0,0,Stage 2 hypertension; High cholesterol,0,0
+235344,188,0,0,0,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+236763,137,350,0,1,Stage 1 hypertension; High cholesterol; Abnormal resting ECG,0,1
+240461,200,247,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,0
+247055,182,177,0,1,Stage 2 hypertension; Abnormal resting ECG,0,1
+260870,127,269,0,0,High cholesterol,0,0
+266839,196,253,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+322287,177,397,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+327110,136,164,0,0,Stage 1 hypertension,0,0
+335359,156,223,0,2,Stage 2 hypertension; Abnormal resting ECG,0,1
+384606,191,349,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+390931,101,352,0,1,High cholesterol; Abnormal resting ECG,0,0
+390988,198,253,0,0,Stage 2 hypertension; High cholesterol,0,0
+407924,157,0,0,2,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+417218,126,478,1,2,High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+422067,192,521,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+448075,97,175,0,0,No risk rule fired,0,0
+463851,199,248,0,0,Stage 2 hypertension; High cholesterol,0,0
+478864,186,404,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+508126,153,357,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,0
+509328,164,86,0,1,NEEDS HUMAN REVIEW: cholesterol 86 is outside the codebook range 126 to 564,1,1
+539147,126,357,0,0,High cholesterol,0,0
+551769,189,231,1,1,Stage 2 hypertension; High fasting blood sugar; Abnormal resting ECG,0,1
+557682,200,247,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,0
+558602,99,248,0,0,High cholesterol,0,0
+571695,132,241,0,1,Stage 1 hypertension; High cholesterol; Abnormal resting ECG,0,0
+572002,159,546,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+579647,123,326,1,2,High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+610164,186,381,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+611832,136,417,0,1,Stage 1 hypertension; High cholesterol; Abnormal resting ECG,0,1
+613907,198,472,0,0,Stage 2 hypertension; High cholesterol,0,1
+630022,135,252,0,0,Stage 1 hypertension; High cholesterol,0,0
+631691,126,296,0,1,High cholesterol; Abnormal resting ECG,0,0
+640397,193,296,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,0
+643880,124,249,0,0,High cholesterol,0,0
+654438,127,325,0,1,High cholesterol; Abnormal resting ECG,0,0
+669013,125,135,0,0,No risk rule fired,0,0
+675094,178,389,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+681464,139,536,0,2,Stage 1 hypertension; High cholesterol; Abnormal resting ECG,0,1
+690148,189,231,0,0,Stage 2 hypertension,0,1
+691506,170,248,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+701164,186,211,0,2,Stage 2 hypertension; Abnormal resting ECG,0,1
+715422,128,199,1,2,High fasting blood sugar; Abnormal resting ECG,0,1
+719330,144,322,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+721772,161,208,1,2,Stage 2 hypertension; High fasting blood sugar; Abnormal resting ECG,0,1
+727010,142,138,0,0,Stage 2 hypertension,0,0
+732108,183,431,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+732479,196,491,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+734984,140,244,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,0
+765974,137,199,0,0,Stage 1 hypertension,0,0
+766664,136,359,1,2,Stage 1 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+775783,151,193,0,1,Stage 2 hypertension; Abnormal resting ECG,0,1
+783103,200,264,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+786422,143,351,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+804105,132,0,0,1,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+830923,111,357,0,0,High cholesterol,0,0
+834829,172,309,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+849997,195,0,0,1,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+873773,150,176,0,1,Stage 2 hypertension; Abnormal resting ECG,0,1
+877884,141,410,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,0
+878073,153,328,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+884171,191,504,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+891449,189,561,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+903209,137,345,0,1,Stage 1 hypertension; High cholesterol; Abnormal resting ECG,0,0
+914670,131,87,0,2,NEEDS HUMAN REVIEW: cholesterol 87 is outside the codebook range 126 to 564,1,1
+927975,170,177,0,1,Stage 2 hypertension; Abnormal resting ECG,0,1
+946107,126,433,1,2,High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,0
+985463,145,257,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,0
+989394,111,345,0,1,High cholesterol; Abnormal resting ECG,0,0
+990245,126,508,1,2,High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+1003182,99,132,0,0,No risk rule fired,0,0
+1007759,199,316,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+1012510,147,392,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+1017100,143,221,0,0,Stage 2 hypertension,0,0
+1021093,143,481,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+1025078,189,261,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+1030596,143,299,0,0,Stage 2 hypertension; High cholesterol,0,0
+1044234,169,0,0,2,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+1056688,186,236,0,1,Stage 2 hypertension; Abnormal resting ECG,0,0
+1065902,155,336,0,0,Stage 2 hypertension; High cholesterol,0,1
+1084725,172,551,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+1084906,190,0,0,1,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+1090987,151,305,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+1092569,97,502,1,2,High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+1095808,111,133,0,0,No risk rule fired,0,0
+1098402,195,390,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+1124323,180,467,0,0,Stage 2 hypertension; High cholesterol,0,1
+1132998,104,213,0,0,No risk rule fired,0,0
+1160678,130,342,0,0,Stage 1 hypertension; High cholesterol,0,0
+1170542,190,249,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+1175699,184,368,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+1203212,100,354,0,1,High cholesterol; Abnormal resting ECG,0,0
+1204908,155,203,1,1,Stage 2 hypertension; High fasting blood sugar; Abnormal resting ECG,0,1
+1210253,153,268,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,0
+1220488,135,286,1,0,Stage 1 hypertension; High cholesterol; High fasting blood sugar,0,1
+1221099,180,222,0,0,Stage 2 hypertension,0,1
+1224931,191,363,0,0,Stage 2 hypertension; High cholesterol,0,1
+1225852,125,146,0,1,Abnormal resting ECG,0,0
+1226161,138,86,0,0,NEEDS HUMAN REVIEW: cholesterol 86 is outside the codebook range 126 to 564,1,1
+1226373,123,257,1,0,High cholesterol; High fasting blood sugar,0,0
+1266807,135,464,0,0,Stage 1 hypertension; High cholesterol,0,0
+1267468,158,325,0,0,Stage 2 hypertension; High cholesterol,0,0
+1271529,160,475,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+1281255,123,296,1,1,High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,0
+1281446,95,0,0,0,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+1281790,167,230,1,0,Stage 2 hypertension; High fasting blood sugar,0,1
+1285008,170,416,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+1285118,100,336,0,0,High cholesterol,0,0
+1304651,126,268,0,0,High cholesterol,0,0
+1339562,155,433,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,0
+1350601,130,353,0,1,Stage 1 hypertension; High cholesterol; Abnormal resting ECG,0,0
+1353605,97,269,0,0,High cholesterol,0,0
+1356984,154,248,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+1363803,127,139,0,0,No risk rule fired,0,0
+1386321,197,495,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+1394902,131,457,0,1,Stage 1 hypertension; High cholesterol; Abnormal resting ECG,0,1
+1398714,198,137,0,0,Stage 2 hypertension,0,0
+1399042,100,132,0,0,No risk rule fired,0,0
+1403456,159,212,0,1,Stage 2 hypertension; Abnormal resting ECG,0,1
+1409780,137,517,0,0,Stage 1 hypertension; High cholesterol,0,1
+1415717,147,554,0,0,Stage 2 hypertension; High cholesterol,0,1
+1424588,126,306,0,0,High cholesterol,0,0
+1455826,175,287,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+1471886,177,537,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+1472578,136,357,0,1,Stage 1 hypertension; High cholesterol; Abnormal resting ECG,0,0
+1485498,158,336,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,0
+1493379,152,0,0,0,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+1506832,198,248,0,0,Stage 2 hypertension; High cholesterol,0,0
+1507043,175,552,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+1508993,122,318,1,2,High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,0
+1509256,191,499,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+1511129,155,478,0,0,Stage 2 hypertension; High cholesterol,0,1
+1519340,159,269,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+1524353,124,310,1,2,High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+1527468,104,403,0,0,High cholesterol,0,1
+1585190,133,357,0,0,Stage 1 hypertension; High cholesterol,0,0
+1593079,161,0,0,1,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+1597380,163,239,1,0,Stage 2 hypertension; High fasting blood sugar,0,1
+1604440,163,0,0,0,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+1605778,132,330,0,1,Stage 1 hypertension; High cholesterol; Abnormal resting ECG,0,0
+1607842,174,502,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+1610423,108,278,0,0,High cholesterol,0,0
+1614835,146,181,0,0,Stage 2 hypertension,0,1
+1627834,152,327,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+1639206,143,142,0,0,Stage 2 hypertension,0,0
+1645412,176,385,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+1647479,143,209,0,1,Stage 2 hypertension; Abnormal resting ECG,0,0
+1660826,158,333,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+1665169,132,413,1,1,Stage 1 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+1666741,189,545,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+1670819,194,390,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+1676337,121,318,0,1,High cholesterol; Abnormal resting ECG,0,0
+1702421,140,166,0,1,Stage 2 hypertension; Abnormal resting ECG,0,0
+1714963,186,540,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+1724377,190,445,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+1725239,195,225,0,1,Stage 2 hypertension; Abnormal resting ECG,0,0
+1725642,137,552,1,2,Stage 1 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+1731904,125,354,0,0,High cholesterol,0,0
+1735652,200,239,0,0,Stage 2 hypertension,0,1
+1740778,135,248,0,0,Stage 1 hypertension; High cholesterol,0,0
+1764503,157,179,0,1,Stage 2 hypertension; Abnormal resting ECG,0,1
+1765496,184,418,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+1767879,170,498,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+1780544,126,427,1,0,High cholesterol; High fasting blood sugar,0,1
+1783664,137,378,0,1,Stage 1 hypertension; High cholesterol; Abnormal resting ECG,0,0
+1806163,133,307,1,1,Stage 1 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+1825101,122,212,0,1,Abnormal resting ECG,0,0
+1833067,187,398,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+1853628,173,412,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+1868113,185,534,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+1872361,132,281,0,0,Stage 1 hypertension; High cholesterol,0,0
+1873272,193,428,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,0
+1889122,156,354,0,0,Stage 2 hypertension; High cholesterol,0,1
+1891230,152,372,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+1896631,195,300,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+1900749,178,442,0,0,Stage 2 hypertension; High cholesterol,0,1
+1921320,180,547,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+1930416,198,239,1,1,Stage 2 hypertension; High fasting blood sugar; Abnormal resting ECG,0,1
+1932417,193,602,0,1,NEEDS HUMAN REVIEW: cholesterol 602 is outside the codebook range 126 to 564,1,1
+1943334,105,132,0,0,No risk rule fired,0,0
+1971606,125,264,0,0,High cholesterol,0,0
+1975294,140,337,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,0
+2013933,160,501,0,0,Stage 2 hypertension; High cholesterol,0,1
+2014195,174,503,0,0,Stage 2 hypertension; High cholesterol,0,1
+2015060,150,279,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+2025910,167,373,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+2049957,174,253,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+2051366,121,271,1,1,High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+2060446,186,359,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+2061183,183,466,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+2070986,139,165,0,1,Stage 1 hypertension; Abnormal resting ECG,0,0
+2080399,94,254,0,1,High cholesterol; Abnormal resting ECG,0,1
+2090417,160,513,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+2098444,187,415,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+2104974,135,342,0,1,Stage 1 hypertension; High cholesterol; Abnormal resting ECG,0,0
+2109351,189,196,1,2,Stage 2 hypertension; High fasting blood sugar; Abnormal resting ECG,0,1
+2109987,195,268,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,0
+2114615,155,87,0,0,NEEDS HUMAN REVIEW: cholesterol 87 is outside the codebook range 126 to 564,1,1
+2116332,190,476,0,0,Stage 2 hypertension; High cholesterol,0,1
+2136992,138,137,0,0,Stage 1 hypertension,0,0
+2141002,166,393,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+2167793,190,439,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+2188074,184,321,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+2196659,131,465,0,0,Stage 1 hypertension; High cholesterol,0,0
+2198377,129,325,0,0,High cholesterol,0,0
+2204893,126,139,0,0,No risk rule fired,0,0
+2206421,172,204,0,1,Stage 2 hypertension; Abnormal resting ECG,0,0
+2245558,181,86,0,2,NEEDS HUMAN REVIEW: cholesterol 86 is outside the codebook range 126 to 564,1,1
+2246544,198,354,0,0,Stage 2 hypertension; High cholesterol,0,0
+2256210,170,378,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+2260532,105,142,0,0,No risk rule fired,0,0
+2283852,184,407,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+2289299,154,545,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+2297967,129,257,0,0,High cholesterol,0,0
+2300065,132,345,0,0,Stage 1 hypertension; High cholesterol,0,0
+2301297,183,0,0,2,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+2302709,139,397,0,0,Stage 1 hypertension; High cholesterol,0,0
+2320467,142,325,0,0,Stage 2 hypertension; High cholesterol,0,0
+2327071,133,461,1,2,Stage 1 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,0
+2342132,139,396,0,0,Stage 1 hypertension; High cholesterol,0,0
+2356338,140,498,0,0,Stage 2 hypertension; High cholesterol,0,1
+2373860,104,0,0,1,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+2383390,126,302,0,1,High cholesterol; Abnormal resting ECG,0,0
+2399026,131,164,0,0,Stage 1 hypertension,0,0
+2406000,141,436,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+2423606,137,389,0,1,Stage 1 hypertension; High cholesterol; Abnormal resting ECG,0,1
+2423824,135,402,1,2,Stage 1 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+2424524,153,220,1,2,Stage 2 hypertension; High fasting blood sugar; Abnormal resting ECG,0,1
+2440263,166,281,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+2455025,105,333,0,0,High cholesterol,0,0
+2462250,134,222,0,0,Stage 1 hypertension,0,0
+2465120,134,415,1,0,Stage 1 hypertension; High cholesterol; High fasting blood sugar,0,1
+2474565,196,342,0,0,Stage 2 hypertension; High cholesterol,0,0
+2490989,111,133,0,0,No risk rule fired,0,0
+2511221,168,424,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+2527921,138,478,0,0,Stage 1 hypertension; High cholesterol,0,1
+2539279,96,277,0,0,High cholesterol,0,0
+2544380,196,368,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+2546996,123,297,1,1,High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+2560979,127,135,0,0,No risk rule fired,0,0
+2564647,135,165,0,0,Stage 1 hypertension,0,0
+2578161,198,318,0,0,Stage 2 hypertension; High cholesterol,0,0
+2586410,173,0,0,0,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+2590815,130,352,0,0,Stage 1 hypertension; High cholesterol,0,0
+2593270,100,336,0,0,High cholesterol,0,0
+2609277,168,0,0,2,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+2616816,200,379,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+2620203,182,0,0,1,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+2651243,155,400,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+2655200,104,289,0,0,High cholesterol,0,0
+2658269,197,289,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+2667219,169,370,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+2673741,198,464,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+2680013,195,296,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+2683380,176,505,0,0,Stage 2 hypertension; High cholesterol,0,1
+2689974,147,357,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+2700596,139,221,0,0,Stage 1 hypertension,0,0
+2735498,125,269,0,0,High cholesterol,0,0
+2746917,162,442,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+2751213,102,258,0,0,High cholesterol,0,0
+2754754,191,433,0,0,Stage 2 hypertension; High cholesterol,0,1
+2769536,127,139,0,0,No risk rule fired,0,0
+2769746,143,357,0,0,Stage 2 hypertension; High cholesterol,0,0
+2774854,110,260,0,0,High cholesterol,0,0
+2775216,166,184,0,2,Stage 2 hypertension; Abnormal resting ECG,0,1
+2780941,170,174,0,1,Stage 2 hypertension; Abnormal resting ECG,0,1
+2783097,162,339,0,0,Stage 2 hypertension; High cholesterol,0,1
+2798427,159,181,0,2,Stage 2 hypertension; Abnormal resting ECG,0,1
+2800242,176,239,1,0,Stage 2 hypertension; High fasting blood sugar,0,1
+2810745,130,343,0,0,Stage 1 hypertension; High cholesterol,0,1
+2825426,195,404,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+2827785,140,354,0,0,Stage 2 hypertension; High cholesterol,0,0
+2833999,183,534,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+2843029,133,469,1,2,Stage 1 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+2852742,121,138,0,0,No risk rule fired,0,0
+2860134,148,540,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+2879204,197,194,0,2,Stage 2 hypertension; Abnormal resting ECG,0,1
+2879288,122,135,0,0,No risk rule fired,0,0
+2892852,155,169,0,1,Stage 2 hypertension; Abnormal resting ECG,0,0
+2893921,195,335,0,0,Stage 2 hypertension; High cholesterol,0,0
+2898136,126,405,0,1,High cholesterol; Abnormal resting ECG,0,0
+2901847,138,165,0,1,Stage 1 hypertension; Abnormal resting ECG,0,0
+2907188,147,142,0,0,Stage 2 hypertension,0,0
+2923886,126,172,0,0,No risk rule fired,0,1
+2952866,129,186,0,2,Abnormal resting ECG,0,1
+2956524,94,258,0,1,High cholesterol; Abnormal resting ECG,0,0
+2962309,199,515,0,0,Stage 2 hypertension; High cholesterol,0,1
+2965235,187,488,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+2970677,178,237,0,0,Stage 2 hypertension,0,1
+2971800,120,342,1,0,High cholesterol; High fasting blood sugar,0,0
+2972485,153,428,0,0,Stage 2 hypertension; High cholesterol,0,0
+2976277,187,547,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+2981038,164,0,0,2,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+2988034,126,139,0,0,No risk rule fired,0,0
+2990495,153,501,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+2991520,198,472,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+2994643,125,411,0,0,High cholesterol,0,0
+3011851,198,272,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+3021396,137,238,0,0,Stage 1 hypertension,0,0
+3049410,127,225,0,1,Abnormal resting ECG,0,1
+3063398,127,146,0,1,Abnormal resting ECG,0,0
+3108856,149,142,0,0,Stage 2 hypertension,0,0
+3113609,142,250,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,0
+3123488,178,332,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+3129660,122,134,0,0,No risk rule fired,0,0
+3140902,169,0,0,1,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+3142651,156,602,1,1,NEEDS HUMAN REVIEW: cholesterol 602 is outside the codebook range 126 to 564,1,1
+3146687,165,255,0,0,Stage 2 hypertension; High cholesterol,0,1
+3157999,194,307,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+3168369,180,561,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+3178004,136,264,0,1,Stage 1 hypertension; High cholesterol; Abnormal resting ECG,0,1
+3178400,180,0,0,1,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+3180614,129,168,0,0,No risk rule fired,0,0
+3185677,179,367,0,0,Stage 2 hypertension; High cholesterol,0,1
+3188178,143,139,0,0,Stage 2 hypertension,0,0
+3205528,180,0,0,1,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+3225267,169,470,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+3237314,127,343,0,0,High cholesterol,0,0
+3245660,139,213,0,1,Stage 1 hypertension; Abnormal resting ECG,0,0
+3258752,132,494,0,2,Stage 1 hypertension; High cholesterol; Abnormal resting ECG,0,1
+3318641,127,248,0,0,High cholesterol,0,0
+3322620,190,276,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+3328780,195,345,0,0,Stage 2 hypertension; High cholesterol,0,0
+3329303,163,182,0,1,Stage 2 hypertension; Abnormal resting ECG,0,1
+3336723,191,386,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+3347947,142,357,0,0,Stage 2 hypertension; High cholesterol,0,0
+3353178,121,316,0,0,High cholesterol,0,0
+3374737,164,419,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+3378132,197,282,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+3384315,191,537,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+3388345,197,316,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,0
+3388908,171,277,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+3389011,169,367,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+3389865,96,430,1,2,High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+3399270,130,266,1,0,Stage 1 hypertension; High cholesterol; High fasting blood sugar,0,1
+3399666,120,479,1,0,High cholesterol; High fasting blood sugar,0,1
+3400055,100,331,0,0,High cholesterol,0,0
+3414000,192,452,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+3452125,108,347,0,0,High cholesterol,0,0
+3461196,178,491,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+3491565,153,263,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,0
+3511554,171,404,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+3513074,130,197,0,0,Stage 1 hypertension,0,1
+3531299,138,345,0,1,Stage 1 hypertension; High cholesterol; Abnormal resting ECG,0,0
+3536654,197,199,0,0,Stage 2 hypertension,0,0
+3547317,96,354,0,0,High cholesterol,0,0
+3547923,142,203,1,1,Stage 2 hypertension; High fasting blood sugar; Abnormal resting ECG,0,1
+3559768,177,303,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+3570955,140,345,0,0,Stage 2 hypertension; High cholesterol,0,0
+3575578,100,343,0,0,High cholesterol,0,0
+3579280,192,390,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+3579884,193,463,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+3585136,126,356,0,0,High cholesterol,0,0
+3628782,140,489,0,0,Stage 2 hypertension; High cholesterol,0,1
+3637194,147,268,0,0,Stage 2 hypertension; High cholesterol,0,0
+3638403,151,444,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+3647193,127,420,0,2,High cholesterol; Abnormal resting ECG,0,1
+3652870,141,433,0,0,Stage 2 hypertension; High cholesterol,0,0
+3657921,197,341,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,0
+3671441,135,432,0,0,Stage 1 hypertension; High cholesterol,0,0
+3671823,128,0,0,1,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+3674307,159,349,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+3682320,190,297,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+3683503,124,248,0,0,High cholesterol,0,0
+3687703,200,194,0,1,Stage 2 hypertension; Abnormal resting ECG,0,1
+3697520,167,526,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+3726537,122,319,0,1,High cholesterol; Abnormal resting ECG,0,0
+3735574,177,249,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+3739931,130,248,0,1,Stage 1 hypertension; High cholesterol; Abnormal resting ECG,0,0
+3758189,180,245,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+3788670,198,336,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,0
+3803902,125,268,1,0,High cholesterol; High fasting blood sugar,0,0
+3809040,129,404,0,1,High cholesterol; Abnormal resting ECG,0,1
+3821944,162,279,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+3829047,165,193,0,2,Stage 2 hypertension; Abnormal resting ECG,0,1
+3842005,102,257,0,1,High cholesterol; Abnormal resting ECG,0,0
+3854020,127,431,1,0,High cholesterol; High fasting blood sugar,0,1
+3863873,126,432,1,1,High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,0
+3874384,134,209,0,2,Stage 1 hypertension; Abnormal resting ECG,0,1
+3878653,105,352,0,0,High cholesterol,0,0
+3884097,105,267,0,0,High cholesterol,0,0
+3916403,162,0,0,1,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+3936656,149,475,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+3937416,125,345,0,0,High cholesterol,0,0
+3939568,139,316,0,0,Stage 1 hypertension; High cholesterol,0,0
+3939848,135,355,0,0,Stage 1 hypertension; High cholesterol,0,0
+3943939,121,336,0,1,High cholesterol; Abnormal resting ECG,0,0
+3966249,125,214,0,0,No risk rule fired,0,0
+3979358,150,353,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+4007824,111,235,0,0,No risk rule fired,0,0
+4025602,196,433,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+4052742,120,464,0,1,High cholesterol; Abnormal resting ECG,0,1
+4071119,127,325,0,0,High cholesterol,0,0
+4073678,195,338,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+4074097,132,287,0,2,Stage 1 hypertension; High cholesterol; Abnormal resting ECG,0,1
+4085974,124,0,0,2,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+4091830,182,403,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+4102655,97,0,0,1,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+4102682,194,498,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+4111303,101,354,0,1,High cholesterol; Abnormal resting ECG,0,0
+4117516,139,414,1,2,Stage 1 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+4120616,193,546,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+4148732,188,278,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+4157602,186,209,0,1,Stage 2 hypertension; Abnormal resting ECG,0,1
+4162595,131,408,0,0,Stage 1 hypertension; High cholesterol,0,0
+4166725,169,436,0,0,Stage 2 hypertension; High cholesterol,0,0
+4172260,108,133,0,0,No risk rule fired,0,0
+4194115,193,142,0,0,Stage 2 hypertension,0,0
+4203414,132,307,0,0,Stage 1 hypertension; High cholesterol,0,0
+4227540,152,0,0,0,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+4238486,199,536,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+4241151,132,348,0,1,Stage 1 hypertension; High cholesterol; Abnormal resting ECG,0,0
+4254963,190,0,0,1,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+4257213,163,470,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+4276632,145,354,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,0
+4282206,149,334,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+4287435,131,559,0,2,Stage 1 hypertension; High cholesterol; Abnormal resting ECG,0,1
+4296400,192,209,0,0,Stage 2 hypertension,0,1
+4297588,175,487,0,0,Stage 2 hypertension; High cholesterol,0,1
+4302180,185,255,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+4308276,100,269,0,1,High cholesterol; Abnormal resting ECG,0,0
+4315129,198,137,0,1,Stage 2 hypertension; Abnormal resting ECG,0,0
+4362345,128,546,0,1,High cholesterol; Abnormal resting ECG,0,1
+4378765,149,0,0,0,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+4383279,185,212,0,0,Stage 2 hypertension,0,1
+4396278,140,0,0,2,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+4401333,196,404,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+4411066,195,272,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,0
+4420753,111,266,0,1,High cholesterol; Abnormal resting ECG,0,0
+4434234,157,367,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+4441075,130,308,0,1,Stage 1 hypertension; High cholesterol; Abnormal resting ECG,0,0
+4441115,158,0,0,2,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+4441233,131,497,0,0,Stage 1 hypertension; High cholesterol,0,1
+4496967,130,214,1,1,Stage 1 hypertension; High fasting blood sugar; Abnormal resting ECG,0,1
+4501426,150,146,0,1,Stage 2 hypertension; Abnormal resting ECG,0,0
+4502159,170,183,0,2,Stage 2 hypertension; Abnormal resting ECG,0,1
+4503480,169,601,1,2,NEEDS HUMAN REVIEW: cholesterol 601 is outside the codebook range 126 to 564,1,1
+4507674,134,277,0,0,Stage 1 hypertension; High cholesterol,0,1
+4507830,197,243,0,0,Stage 2 hypertension; High cholesterol,0,1
+4526019,177,499,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+4526296,194,358,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+4527408,124,333,0,1,High cholesterol; Abnormal resting ECG,0,0
+4528311,100,132,0,0,No risk rule fired,0,0
+4544336,130,385,1,1,Stage 1 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+4559274,193,327,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,0
+4560058,101,270,0,0,High cholesterol,0,0
+4575169,147,292,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,0
+4612336,197,246,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+4614578,195,535,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+4618195,128,336,0,0,High cholesterol,0,0
+4649810,125,268,0,0,High cholesterol,0,1
+4655982,133,356,0,1,Stage 1 hypertension; High cholesterol; Abnormal resting ECG,0,0
+4657167,140,139,0,0,Stage 2 hypertension,0,0
+4662836,120,316,0,0,High cholesterol,0,0
+4679050,153,0,0,0,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+4688023,139,409,0,0,Stage 1 hypertension; High cholesterol,0,0
+4693889,133,164,0,0,Stage 1 hypertension,0,0
+4696338,173,446,0,0,Stage 2 hypertension; High cholesterol,0,1
+4704955,196,492,0,0,Stage 2 hypertension; High cholesterol,0,1
+4709771,167,457,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+4709978,157,361,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+4726752,157,0,0,2,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+4730381,145,354,0,0,Stage 2 hypertension; High cholesterol,0,1
+4735832,143,325,0,0,Stage 2 hypertension; High cholesterol,0,0
+4736052,200,248,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,0
+4739479,183,517,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+4750273,126,180,0,0,No risk rule fired,0,1
+4753307,142,465,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,0
+4756686,110,254,0,0,High cholesterol,0,0
+4758670,98,275,1,1,High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+4759302,195,247,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,0
+4769326,125,386,0,0,High cholesterol,0,1
+4771856,127,249,0,1,High cholesterol; Abnormal resting ECG,0,0
+4772855,137,248,1,0,Stage 1 hypertension; High cholesterol; High fasting blood sugar,0,0
+4819001,142,397,0,0,Stage 2 hypertension; High cholesterol,0,0
+4833645,133,438,0,0,Stage 1 hypertension; High cholesterol,0,1
+4837302,164,268,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+4838705,143,354,0,0,Stage 2 hypertension; High cholesterol,0,0
+4857553,121,134,0,0,No risk rule fired,0,0
+4863691,180,208,0,2,Stage 2 hypertension; Abnormal resting ECG,0,1
+4883404,111,134,0,0,No risk rule fired,0,0
+4891485,136,410,0,0,Stage 1 hypertension; High cholesterol,0,0
+4920284,142,230,0,2,Stage 2 hypertension; Abnormal resting ECG,0,1
+4922593,143,203,0,0,Stage 2 hypertension,0,0
+4947244,142,257,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,0
+4948589,150,205,1,1,Stage 2 hypertension; High fasting blood sugar; Abnormal resting ECG,0,1
+4956428,135,201,0,1,Stage 1 hypertension; Abnormal resting ECG,0,0
+4959730,137,354,0,0,Stage 1 hypertension; High cholesterol,0,0
+4975266,153,436,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,0
+4975620,132,448,1,1,Stage 1 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+4983604,142,165,0,1,Stage 2 hypertension; Abnormal resting ECG,0,0
+4989253,143,137,0,1,Stage 2 hypertension; Abnormal resting ECG,0,0
+4994167,94,368,0,0,High cholesterol,0,1
+5005117,149,494,0,0,Stage 2 hypertension; High cholesterol,0,1
+5015938,169,432,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,0
+5022940,186,194,0,0,Stage 2 hypertension,0,0
+5036282,121,257,0,0,High cholesterol,0,0
+5045860,135,522,1,1,Stage 1 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+5057439,143,264,0,0,Stage 2 hypertension; High cholesterol,0,0
+5072642,158,0,0,0,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+5076312,99,539,1,0,High cholesterol; High fasting blood sugar,0,1
+5082393,199,313,0,0,Stage 2 hypertension; High cholesterol,0,0
+5089635,174,0,0,0,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+5096857,125,281,0,0,High cholesterol,0,0
+5098750,198,0,0,2,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+5102529,101,268,0,0,High cholesterol,0,0
+5110254,190,535,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+5125568,147,487,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+5130129,121,328,0,1,High cholesterol; Abnormal resting ECG,0,0
+5158666,126,336,0,0,High cholesterol,0,0
+5221954,195,421,0,0,Stage 2 hypertension; High cholesterol,0,1
+5229155,158,198,0,2,Stage 2 hypertension; Abnormal resting ECG,0,1
+5232864,130,268,0,0,Stage 1 hypertension; High cholesterol,0,0
+5233281,140,220,0,1,Stage 2 hypertension; Abnormal resting ECG,0,0
+5243818,195,201,1,1,Stage 2 hypertension; High fasting blood sugar; Abnormal resting ECG,0,1
+5252644,180,346,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+5263217,129,376,0,1,High cholesterol; Abnormal resting ECG,0,1
+5265202,138,137,0,0,Stage 1 hypertension,0,0
+5265394,134,274,0,2,Stage 1 hypertension; High cholesterol; Abnormal resting ECG,0,1
+5267837,198,0,0,0,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+5288766,104,371,0,0,High cholesterol,0,1
+5295100,130,318,0,0,Stage 1 hypertension; High cholesterol,0,0
+5321195,131,501,0,2,Stage 1 hypertension; High cholesterol; Abnormal resting ECG,0,1
+5322317,181,296,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,0
+5331000,192,410,0,0,Stage 2 hypertension; High cholesterol,0,0
+5335257,161,521,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+5349634,129,296,1,1,High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,0
+5354471,186,544,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+5385924,102,268,1,0,High cholesterol; High fasting blood sugar,0,0
+5402020,183,268,0,0,Stage 2 hypertension; High cholesterol,0,0
+5406062,144,211,1,1,Stage 2 hypertension; High fasting blood sugar; Abnormal resting ECG,0,1
+5409963,198,412,0,0,Stage 2 hypertension; High cholesterol,0,1
+5423987,135,338,1,0,Stage 1 hypertension; High cholesterol; High fasting blood sugar,0,1
+5446017,191,433,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+5460604,198,368,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+5468790,181,180,0,0,Stage 2 hypertension,0,1
+5492014,198,280,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+5499156,192,237,1,1,Stage 2 hypertension; High fasting blood sugar; Abnormal resting ECG,0,1
+5536346,121,316,0,0,High cholesterol,0,0
+5564669,155,352,0,0,Stage 2 hypertension; High cholesterol,0,0
+5576229,110,322,0,0,High cholesterol,0,0
+5577626,191,0,0,2,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+5587450,174,560,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+5604410,108,133,0,0,No risk rule fired,0,0
+5607193,144,177,0,1,Stage 2 hypertension; Abnormal resting ECG,0,1
+5610737,150,397,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+5636929,141,520,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+5638903,174,262,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+5646401,128,296,1,1,High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,0
+5661764,139,258,1,0,Stage 1 hypertension; High cholesterol; High fasting blood sugar,0,0
+5668661,186,242,0,0,Stage 2 hypertension; High cholesterol,0,1
+5671580,159,0,0,1,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+5677289,127,286,0,0,High cholesterol,0,0
+5681001,178,274,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+5685698,190,225,0,0,Stage 2 hypertension,0,0
+5692860,176,495,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+5705297,189,356,0,0,Stage 2 hypertension; High cholesterol,0,0
+5708857,155,301,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+5731759,187,291,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+5753300,136,352,0,0,Stage 1 hypertension; High cholesterol,0,0
+5765194,137,193,0,2,Stage 1 hypertension; Abnormal resting ECG,0,1
+5783786,150,376,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+5788201,104,366,0,0,High cholesterol,0,0
+5805898,141,178,0,0,Stage 2 hypertension,0,0
+5815625,101,268,0,0,High cholesterol,0,0
+5816203,138,268,0,1,Stage 1 hypertension; High cholesterol; Abnormal resting ECG,0,0
+5817785,170,298,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+5839336,158,281,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,0
+5845395,154,299,0,0,Stage 2 hypertension; High cholesterol,0,1
+5852585,154,429,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+5853030,108,203,0,0,No risk rule fired,0,0
+5858219,135,435,1,2,Stage 1 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+5872559,131,246,0,1,Stage 1 hypertension; High cholesterol; Abnormal resting ECG,0,1
+5883899,145,553,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+5983501,174,372,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+6018567,143,401,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+6023895,132,0,0,2,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+6027553,145,211,0,1,Stage 2 hypertension; Abnormal resting ECG,0,1
+6029679,172,461,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,0
+6039277,97,132,0,0,No risk rule fired,0,0
+6040211,161,334,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+6041661,199,284,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+6067302,196,313,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,0
+6071279,129,389,0,1,High cholesterol; Abnormal resting ECG,0,1
+6078916,168,383,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+6081734,133,546,1,1,Stage 1 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+6088804,182,488,0,0,Stage 2 hypertension; High cholesterol,0,1
+6096299,156,324,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+6110727,186,461,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,0
+6127786,193,512,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+6138356,128,234,0,0,No risk rule fired,0,0
+6145418,177,352,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+6148429,132,356,0,0,Stage 1 hypertension; High cholesterol,0,0
+6173545,157,260,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+6196587,133,136,0,0,Stage 1 hypertension,0,0
+6214475,126,247,1,0,High cholesterol; High fasting blood sugar,0,0
+6214769,135,523,0,1,Stage 1 hypertension; High cholesterol; Abnormal resting ECG,0,1
+6219254,184,350,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+6230129,97,354,0,0,High cholesterol,0,0
+6231193,193,226,0,0,Stage 2 hypertension,0,1
+6245902,190,341,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+6264164,129,404,0,0,High cholesterol,0,0
+6266067,187,241,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+6276764,155,461,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,0
+6289484,147,223,1,2,Stage 2 hypertension; High fasting blood sugar; Abnormal resting ECG,0,1
+6294295,189,406,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+6295781,120,258,0,0,High cholesterol,0,0
+6296438,148,456,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+6299657,199,484,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+6316727,98,460,1,1,High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+6329988,149,239,0,1,Stage 2 hypertension; Abnormal resting ECG,0,0
+6330462,123,559,0,1,High cholesterol; Abnormal resting ECG,0,1
+6361033,139,231,0,1,Stage 1 hypertension; Abnormal resting ECG,0,0
+6372073,137,291,0,0,Stage 1 hypertension; High cholesterol,0,0
+6376430,188,418,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+6430572,145,207,0,0,Stage 2 hypertension,0,0
+6459603,128,135,0,0,No risk rule fired,0,0
+6492190,185,194,0,2,Stage 2 hypertension; Abnormal resting ECG,0,1
+6496854,136,440,1,1,Stage 1 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+6503267,174,313,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+6505912,143,432,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,0
+6515641,125,306,1,2,High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+6544543,142,483,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+6545358,126,354,0,1,High cholesterol; Abnormal resting ECG,0,0
+6557056,166,215,0,2,Stage 2 hypertension; Abnormal resting ECG,0,1
+6566981,100,132,0,0,No risk rule fired,0,0
+6567983,108,354,0,0,High cholesterol,0,0
+6595502,136,215,0,0,Stage 1 hypertension,0,0
+6596175,126,316,0,1,High cholesterol; Abnormal resting ECG,0,0
+6601064,98,213,0,0,No risk rule fired,0,0
+6614078,125,430,0,2,High cholesterol; Abnormal resting ECG,0,1
+6622120,175,367,0,0,Stage 2 hypertension; High cholesterol,0,1
+6632544,134,400,0,0,Stage 1 hypertension; High cholesterol,0,0
+6644369,140,242,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+6649323,140,345,0,0,Stage 2 hypertension; High cholesterol,0,0
+6657140,110,257,1,1,High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,0
+6659115,130,247,0,1,Stage 1 hypertension; High cholesterol; Abnormal resting ECG,0,0
+6668906,185,486,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+6680365,196,179,0,0,Stage 2 hypertension,0,1
+6685146,140,85,0,2,NEEDS HUMAN REVIEW: cholesterol 85 is outside the codebook range 126 to 564,1,1
+6694019,140,389,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+6708190,104,381,0,1,High cholesterol; Abnormal resting ECG,0,1
+6716921,149,306,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+6725750,95,299,1,2,High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+6757890,167,200,1,0,Stage 2 hypertension; High fasting blood sugar,0,1
+6769686,165,323,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+6781392,165,234,0,0,Stage 2 hypertension,0,0
+6784916,137,247,1,0,Stage 1 hypertension; High cholesterol; High fasting blood sugar,0,0
+6814546,163,295,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+6828182,167,198,1,1,Stage 2 hypertension; High fasting blood sugar; Abnormal resting ECG,0,1
+6833440,127,341,1,2,High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,0
+6839487,130,329,0,0,Stage 1 hypertension; High cholesterol,0,0
+6845987,124,504,0,2,High cholesterol; Abnormal resting ECG,0,1
+6848949,127,139,0,0,No risk rule fired,0,0
+6859171,142,287,0,0,Stage 2 hypertension; High cholesterol,0,1
+6861063,125,505,0,1,High cholesterol; Abnormal resting ECG,0,1
+6863138,183,367,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+6865627,127,275,0,1,High cholesterol; Abnormal resting ECG,0,0
+6873102,190,388,0,0,Stage 2 hypertension; High cholesterol,0,1
+6895349,127,231,0,0,No risk rule fired,0,0
+6906010,194,265,0,0,Stage 2 hypertension; High cholesterol,0,0
+6908751,135,276,0,1,Stage 1 hypertension; High cholesterol; Abnormal resting ECG,0,1
+6909573,128,403,0,0,High cholesterol,0,0
+6920071,183,530,0,0,Stage 2 hypertension; High cholesterol,0,1
+6923834,130,357,0,0,Stage 1 hypertension; High cholesterol,0,0
+6924884,182,350,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+6929488,123,545,0,0,High cholesterol,0,1
+6937534,105,133,0,1,Abnormal resting ECG,0,0
+6938965,96,257,0,0,High cholesterol,0,0
+6941564,155,238,1,1,Stage 2 hypertension; High fasting blood sugar; Abnormal resting ECG,0,1
+6965501,154,559,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+6978769,173,246,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+6981324,199,346,0,0,Stage 2 hypertension; High cholesterol,0,0
+6981961,180,517,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+6998797,143,316,0,0,Stage 2 hypertension; High cholesterol,0,0
+7010584,135,336,0,1,Stage 1 hypertension; High cholesterol; Abnormal resting ECG,0,0
+7042002,168,477,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+7043420,157,457,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+7053504,105,233,0,0,No risk rule fired,0,0
+7060962,124,270,0,0,High cholesterol,0,0
+7105018,190,552,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+7127580,187,314,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+7128147,105,284,0,0,High cholesterol,0,0
+7132968,136,486,1,2,Stage 1 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+7162284,144,303,0,0,Stage 2 hypertension; High cholesterol,0,0
+7162945,194,392,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+7163536,126,268,1,0,High cholesterol; High fasting blood sugar,0,0
+7189185,129,169,0,1,Abnormal resting ECG,0,0
+7190341,180,489,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+7208720,186,427,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+7213292,143,368,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+7217573,186,334,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+7218033,185,440,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+7218240,150,324,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+7236209,154,168,0,1,Stage 2 hypertension; Abnormal resting ECG,0,0
+7238526,155,469,0,0,Stage 2 hypertension; High cholesterol,0,1
+7245486,145,342,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,0
+7245712,127,336,0,1,High cholesterol; Abnormal resting ECG,0,0
+7249323,146,272,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+7258757,127,248,0,1,High cholesterol; Abnormal resting ECG,0,0
+7265302,133,393,0,0,Stage 1 hypertension; High cholesterol,0,0
+7266028,199,452,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+7266995,133,433,0,0,Stage 1 hypertension; High cholesterol,0,0
+7292661,155,194,0,0,Stage 2 hypertension,0,0
+7295902,142,139,0,0,Stage 2 hypertension,0,0
+7315894,179,519,0,0,Stage 2 hypertension; High cholesterol,0,1
+7319588,169,437,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+7347233,191,455,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+7351956,122,325,0,0,High cholesterol,0,0
+7359727,96,268,1,0,High cholesterol; High fasting blood sugar,0,0
+7361732,134,316,0,1,Stage 1 hypertension; High cholesterol; Abnormal resting ECG,0,1
+7364623,182,234,0,0,Stage 2 hypertension,0,1
+7367562,110,339,0,0,High cholesterol,0,0
+7396769,97,234,0,0,No risk rule fired,0,1
+7406027,129,296,1,1,High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,0
+7414428,133,354,0,0,Stage 1 hypertension; High cholesterol,0,0
+7431122,189,367,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+7435759,139,375,0,0,Stage 1 hypertension; High cholesterol,0,0
+7463748,139,170,0,0,Stage 1 hypertension,0,1
+7464436,193,491,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+7475206,130,334,0,0,Stage 1 hypertension; High cholesterol,0,0
+7488420,191,261,0,0,Stage 2 hypertension; High cholesterol,0,1
+7526692,140,0,0,1,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+7527664,152,138,0,0,Stage 2 hypertension,0,0
+7532111,194,432,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,0
+7539535,97,345,0,1,High cholesterol; Abnormal resting ECG,0,0
+7585452,156,411,0,0,Stage 2 hypertension; High cholesterol,0,0
+7597931,145,471,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+7607165,99,322,0,1,High cholesterol; Abnormal resting ECG,0,0
+7618628,177,452,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+7626189,191,532,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+7633136,127,261,0,0,High cholesterol,0,0
+7644731,156,213,0,0,Stage 2 hypertension,0,1
+7671918,185,0,0,1,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+7674180,155,431,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+7678399,124,273,0,1,High cholesterol; Abnormal resting ECG,0,0
+7692311,180,464,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+7694642,124,135,0,0,No risk rule fired,0,0
+7700276,191,252,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+7712383,94,269,0,0,High cholesterol,0,0
+7719396,105,142,0,0,No risk rule fired,0,0
+7724139,133,311,0,2,Stage 1 hypertension; High cholesterol; Abnormal resting ECG,0,1
+7736296,198,137,0,1,Stage 2 hypertension; Abnormal resting ECG,0,0
+7737774,166,459,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+7739948,143,356,0,0,Stage 2 hypertension; High cholesterol,0,0
+7744114,160,553,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+7764967,187,298,0,0,Stage 2 hypertension; High cholesterol,0,1
+7767235,111,247,1,0,High cholesterol; High fasting blood sugar,0,0
+7770217,104,356,1,0,High cholesterol; High fasting blood sugar,0,1
+7797411,149,601,1,0,NEEDS HUMAN REVIEW: cholesterol 601 is outside the codebook range 126 to 564,1,1
+7818937,200,279,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+7827665,127,328,1,2,High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+7866305,98,357,0,0,High cholesterol,0,0
+7878685,135,187,0,0,Stage 1 hypertension,0,0
+7896510,96,248,0,0,High cholesterol,0,0
+7900461,127,258,0,0,High cholesterol,0,0
+7905830,94,174,0,2,Abnormal resting ECG,0,1
+7911205,191,406,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+7912779,111,248,1,0,High cholesterol; High fasting blood sugar,0,0
+7919293,197,377,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+7921468,191,375,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+7938936,183,556,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+7944298,149,86,0,2,NEEDS HUMAN REVIEW: cholesterol 86 is outside the codebook range 126 to 564,1,1
+7958553,123,349,0,1,High cholesterol; Abnormal resting ECG,0,0
+7981620,135,325,0,0,Stage 1 hypertension; High cholesterol,0,0
+7989403,130,279,0,1,Stage 1 hypertension; High cholesterol; Abnormal resting ECG,0,0
+7991574,130,136,0,0,Stage 1 hypertension,0,0
+7992881,124,350,0,0,High cholesterol,0,0
+7998203,99,304,0,0,High cholesterol,0,0
+8004696,163,348,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+8006938,129,230,0,0,No risk rule fired,0,0
+8024106,170,261,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+8038703,196,501,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+8048831,130,517,0,2,Stage 1 hypertension; High cholesterol; Abnormal resting ECG,0,1
+8086036,122,268,1,0,High cholesterol; High fasting blood sugar,0,0
+8096857,170,517,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+8104279,163,601,0,2,NEEDS HUMAN REVIEW: cholesterol 601 is outside the codebook range 126 to 564,1,1
+8126774,137,268,1,0,Stage 1 hypertension; High cholesterol; High fasting blood sugar,0,0
+8134957,187,447,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+8146787,125,248,1,1,High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,0
+8150158,102,248,1,0,High cholesterol; High fasting blood sugar,0,0
+8153544,195,390,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+8159412,195,347,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+8164041,200,264,0,0,Stage 2 hypertension; High cholesterol,0,0
+8166838,127,330,0,1,High cholesterol; Abnormal resting ECG,0,0
+8167072,132,136,0,0,Stage 1 hypertension,0,0
+8170505,126,555,1,1,High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+8177391,96,258,0,0,High cholesterol,0,0
+8182993,133,268,1,0,Stage 1 hypertension; High cholesterol; High fasting blood sugar,0,0
+8196169,197,465,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+8215125,123,311,0,1,High cholesterol; Abnormal resting ECG,0,0
+8218229,105,138,0,1,Abnormal resting ECG,0,0
+8226331,195,493,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+8231451,199,235,0,1,Stage 2 hypertension; Abnormal resting ECG,0,1
+8242762,199,283,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+8254901,198,241,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+8268855,193,259,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+8281970,130,288,0,0,Stage 1 hypertension; High cholesterol,0,0
+8295793,189,188,0,2,Stage 2 hypertension; Abnormal resting ECG,0,1
+8319026,134,461,0,0,Stage 1 hypertension; High cholesterol,0,0
+8321242,125,191,0,2,Abnormal resting ECG,0,1
+8333098,163,0,0,1,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+8343222,100,248,1,1,High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,0
+8347295,193,417,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+8360478,190,531,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+8362380,124,268,0,0,High cholesterol,0,0
+8367432,105,302,0,1,High cholesterol; Abnormal resting ECG,0,0
+8384411,123,248,1,0,High cholesterol; High fasting blood sugar,0,0
+8391593,123,390,0,2,High cholesterol; Abnormal resting ECG,0,1
+8392103,124,342,1,0,High cholesterol; High fasting blood sugar,0,0
+8397705,123,331,1,2,High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+8403091,98,340,1,0,High cholesterol; High fasting blood sugar,0,1
+8406605,104,278,1,1,High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+8416171,121,252,0,0,High cholesterol,0,0
+8421635,136,489,1,0,Stage 1 hypertension; High cholesterol; High fasting blood sugar,0,1
+8432538,170,319,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+8462428,136,214,0,0,Stage 1 hypertension,0,0
+8464219,183,282,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+8477254,153,0,0,2,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+8486543,123,277,0,1,High cholesterol; Abnormal resting ECG,0,1
+8492997,196,433,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+8493413,154,470,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+8494876,152,348,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+8503044,195,487,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+8519674,155,352,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,0
+8519801,173,326,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+8535399,164,342,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+8558705,164,511,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+8562651,101,352,0,0,High cholesterol,0,0
+8565988,127,256,0,0,High cholesterol,0,0
+8566537,130,180,0,0,Stage 1 hypertension,0,0
+8570719,132,268,1,0,Stage 1 hypertension; High cholesterol; High fasting blood sugar,0,0
+8571735,142,169,0,1,Stage 2 hypertension; Abnormal resting ECG,0,0
+8576509,170,422,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+8576605,176,520,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+8579046,186,418,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+8583955,182,331,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+8638224,105,325,0,0,High cholesterol,0,0
+8647082,157,456,0,0,Stage 2 hypertension; High cholesterol,0,1
+8650475,196,367,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+8651418,140,0,0,2,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+8654478,138,237,1,0,Stage 1 hypertension; High fasting blood sugar,0,1
+8658005,128,228,0,0,No risk rule fired,0,0
+8661474,142,194,0,0,Stage 2 hypertension,0,1
+8664761,101,345,0,0,High cholesterol,0,0
+8665500,185,0,0,0,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+8667937,200,465,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,0
+8671909,167,279,0,0,Stage 2 hypertension; High cholesterol,0,0
+8673421,140,432,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,0
+8676287,108,268,1,1,High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,0
+8681940,138,139,0,0,Stage 1 hypertension,0,0
+8693007,184,526,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+8699600,190,200,0,0,Stage 2 hypertension,0,1
+8704054,143,219,0,1,Stage 2 hypertension; Abnormal resting ECG,0,0
+8708251,132,410,0,1,Stage 1 hypertension; High cholesterol; Abnormal resting ECG,0,0
+8712130,151,212,0,0,Stage 2 hypertension,0,1
+8727657,138,471,1,0,Stage 1 hypertension; High cholesterol; High fasting blood sugar,0,1
+8733102,155,410,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,0
+8750970,193,304,0,0,Stage 2 hypertension; High cholesterol,0,0
+8755883,142,529,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+8766028,125,477,1,1,High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+8775862,130,445,0,1,Stage 1 hypertension; High cholesterol; Abnormal resting ECG,0,1
+8778337,122,251,0,1,High cholesterol; Abnormal resting ECG,0,0
+8785318,196,338,0,0,Stage 2 hypertension; High cholesterol,0,1
+8815746,190,0,0,1,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+8820134,192,276,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+8827190,133,303,1,1,Stage 1 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+8838315,198,325,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,0
+8841123,195,320,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+8859288,196,211,0,0,Stage 2 hypertension,0,1
+8859682,159,370,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+8865478,195,420,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+8913109,158,408,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+8916472,135,379,0,0,Stage 1 hypertension; High cholesterol,0,1
+8945180,124,461,0,0,High cholesterol,0,0
+8945920,191,385,0,0,Stage 2 hypertension; High cholesterol,0,1
+8949999,142,137,0,0,Stage 2 hypertension,0,0
+8959842,181,327,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+8973770,156,545,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+8976590,94,433,1,1,High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,0
+8991878,175,511,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+8993950,191,506,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+8998508,110,268,1,0,High cholesterol; High fasting blood sugar,0,0
+9002324,178,0,0,2,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+9018353,165,365,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+9020025,168,253,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+9024169,141,436,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,0
+9025927,129,465,0,0,High cholesterol,0,0
+9051284,124,349,0,0,High cholesterol,0,0
+9068025,138,137,0,0,Stage 1 hypertension,0,0
+9080286,200,248,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,0
+9092194,198,436,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,0
+9094509,187,185,0,2,Stage 2 hypertension; Abnormal resting ECG,0,1
+9109666,184,271,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+9129177,181,393,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+9150731,125,232,0,1,Abnormal resting ECG,0,0
+9151008,148,215,1,0,Stage 2 hypertension; High fasting blood sugar,0,1
+9159795,139,345,1,1,Stage 1 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+9164657,184,267,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+9175692,120,231,0,0,No risk rule fired,0,0
+9178385,133,137,0,1,Stage 1 hypertension; Abnormal resting ECG,0,0
+9184885,190,410,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,0
+9196333,120,211,0,0,No risk rule fired,0,0
+9212375,197,273,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+9219991,128,313,0,1,High cholesterol; Abnormal resting ECG,0,0
+9225387,189,277,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+9238529,196,527,0,0,Stage 2 hypertension; High cholesterol,0,1
+9243626,185,277,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+9252549,200,300,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+9262290,171,356,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+9262423,129,336,0,0,High cholesterol,0,0
+9266696,121,342,0,0,High cholesterol,0,0
+9267357,130,354,0,1,Stage 1 hypertension; High cholesterol; Abnormal resting ECG,0,0
+9271301,164,414,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+9276841,134,507,1,1,Stage 1 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+9281021,140,195,0,2,Stage 2 hypertension; Abnormal resting ECG,0,1
+9284170,139,265,0,0,Stage 1 hypertension; High cholesterol,0,0
+9285359,179,278,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+9294150,176,346,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+9316636,163,433,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+9316752,149,275,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+9317240,95,385,0,2,High cholesterol; Abnormal resting ECG,0,1
+9320062,102,240,0,1,High cholesterol; Abnormal resting ECG,0,0
+9394940,130,411,0,0,Stage 1 hypertension; High cholesterol,0,0
+9402200,156,499,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+9403337,155,558,0,0,Stage 2 hypertension; High cholesterol,0,1
+9403770,183,326,0,0,Stage 2 hypertension; High cholesterol,0,1
+9411745,190,408,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+9412747,161,354,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+9417116,143,258,0,0,Stage 2 hypertension; High cholesterol,0,0
+9448824,142,480,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+9451192,102,357,0,1,High cholesterol; Abnormal resting ECG,0,0
+9456526,129,255,0,1,High cholesterol; Abnormal resting ECG,0,0
+9466309,133,218,0,2,Stage 1 hypertension; Abnormal resting ECG,0,1
+9469066,121,241,0,1,High cholesterol; Abnormal resting ECG,0,0
+9473206,197,348,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+9478617,101,352,0,0,High cholesterol,0,0
+9480386,121,142,0,0,No risk rule fired,0,0
+9480725,122,231,0,0,No risk rule fired,0,0
+9488072,183,365,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+9489544,125,336,0,1,High cholesterol; Abnormal resting ECG,0,1
+9497570,162,0,0,2,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+9501186,135,384,0,0,Stage 1 hypertension; High cholesterol,0,1
+9521986,184,295,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+9533393,143,146,0,1,Stage 2 hypertension; Abnormal resting ECG,0,0
+9557042,161,415,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+9559845,170,352,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+9560710,188,288,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+9579019,184,219,0,2,Stage 2 hypertension; Abnormal resting ECG,0,1
+9598599,139,539,0,2,Stage 1 hypertension; High cholesterol; Abnormal resting ECG,0,1
+9626182,183,513,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+9657376,97,319,0,0,High cholesterol,0,0
+9658676,161,361,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+9661522,199,212,0,1,Stage 2 hypertension; Abnormal resting ECG,0,1
+9668804,197,0,0,1,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+9673101,110,354,0,0,High cholesterol,0,0
+9673918,143,232,0,0,Stage 2 hypertension,0,1
+9688369,126,142,0,0,No risk rule fired,0,0
+9694500,176,0,0,2,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+9694810,145,488,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+9703245,194,250,0,0,Stage 2 hypertension; High cholesterol,0,1
+9718692,94,428,0,0,High cholesterol,0,0
+9732542,184,368,0,0,Stage 2 hypertension; High cholesterol,0,1
+9736370,125,346,0,1,High cholesterol; Abnormal resting ECG,0,0
+9740359,196,354,0,0,Stage 2 hypertension; High cholesterol,0,0
+9759249,160,310,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+9782088,147,0,0,0,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+9791031,136,259,0,0,Stage 1 hypertension; High cholesterol,0,0
+9799509,158,336,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+9810820,193,177,0,0,Stage 2 hypertension,0,1
+9819009,124,182,0,0,No risk rule fired,0,0
+9837223,150,429,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+9846037,120,416,0,2,High cholesterol; Abnormal resting ECG,0,1
+9856541,169,316,0,0,Stage 2 hypertension; High cholesterol,0,1
+9870657,136,279,0,1,Stage 1 hypertension; High cholesterol; Abnormal resting ECG,0,0
+9876043,142,230,0,1,Stage 2 hypertension; Abnormal resting ECG,0,0
+9888918,196,367,0,2,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+9896438,170,354,0,0,Stage 2 hypertension; High cholesterol,0,0
+9911700,183,298,1,2,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,1
+9921653,197,0,0,0,NEEDS HUMAN REVIEW: cholesterol is 0 (probably not measured),1,1
+9937998,125,342,0,0,High cholesterol,0,0
+9949544,139,349,0,2,Stage 1 hypertension; High cholesterol; Abnormal resting ECG,0,1
+9953423,143,258,1,1,Stage 2 hypertension; High cholesterol; High fasting blood sugar; Abnormal resting ECG,0,0
+9965859,156,434,1,0,Stage 2 hypertension; High cholesterol; High fasting blood sugar,0,1
+9988507,186,417,0,1,Stage 2 hypertension; High cholesterol; Abnormal resting ECG,0,1
+9990855,158,270,0,0,Stage 2 hypertension; High cholesterol,0,0
